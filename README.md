@@ -53,7 +53,7 @@ Our technology was later integrated by **[Storm](https://storm.tg)**, the larges
 
 ## 🔗 Web3 & Blockchain (BSVA)
 
-Currently working with the **Bitcoin SV Blockchain Association (BSVA)**, focusing on:
+Currently working with the **BSV Blockchain Association (BSVA)**, focusing on:
 
 - Creating **technical onboarding material** for Web3 developers
 - Designing **enterprise grade data integrity tools** for organizations with massive on-chain transaction volumes
